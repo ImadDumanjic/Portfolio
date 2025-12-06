@@ -5,6 +5,7 @@ import SkillsSection from "../components/SkillsSection";
 import AchievementsSection from "../components/AchievementsSection";
 import ContactSection from "../components/ContactSection";
 import FooterSection from "../components/FooterSection";
+import ProjectsSection from "../components/ProjectsSection";
 
 export default function Portfolio() {
     return (
@@ -14,6 +15,7 @@ export default function Portfolio() {
                 <HeroSection />
                 <AboutSection />
                 <SkillsSection />
+                <ProjectsSection />
                 <AchievementsSection />
                 <ContactSection />
                 <FooterSection />

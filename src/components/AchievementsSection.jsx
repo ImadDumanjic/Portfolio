@@ -5,7 +5,7 @@ const achievements = [
         icon: Trophy,
         title: "Golden Plaque Award",
         description: "Awarded for co-founding REBED, an innovative learning platform for young students to learn programming languages",
-        year: "2024",
+        year: "2023",
         color: "from-yellow-500 to-amber-600",
         bgColor: "bg-yellow-500/10",
     },
