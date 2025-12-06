@@ -67,7 +67,7 @@ const AchievementsSection = () => {
                     {achievements.map((achievement, index) => (
                         <div
                             key={achievement.title}
-                            className="glass-card-hover p-8 relative overflow-hidden group"
+                            className="glass-card-hover p-6 md:p-8 relative overflow-hidden group"
                         >
                             {/* Gradient accent */}
                             <div className={`absolute top-0 left-0 w-1 h-full bg-gradient-to-b ${achievement.color}`} />

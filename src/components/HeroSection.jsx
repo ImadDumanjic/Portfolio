@@ -12,9 +12,9 @@ const HeroSection = () => {
 
             <div className="absolute inset-0 bg-[linear-gradient(to_right,hsl(var(--border)/0.1)_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--border)/0.1)_1px,transparent_1px)] bg-[size:64px_64px]" />
 
-            <div className="absolute top-20 left-20 text-primary/20 text-6xl font-mono animate-float">&lt;/&gt;</div>
-            <div className="absolute bottom-32 right-20 text-accent/20 text-5xl font-mono animate-float delay-300">{"{}"}</div>
-            <div className="absolute top-40 right-40 text-neon-cyan/10 text-4xl font-mono animate-float delay-500">AI</div>
+            <div className="hidden md:block absolute top-20 left-20 text-primary/20 text-6xl font-mono animate-float">&lt;/&gt;</div>
+            <div className="hidden md:block absolute bottom-32 right-20 text-accent/20 text-5xl font-mono animate-float delay-300">{"{}"}</div>
+            <div className="hidden md:block absolute top-40 right-40 text-neon-cyan/10 text-4xl font-mono animate-float delay-500">AI</div>
 
             <div className="relative z-10 container mx-auto px-4">
                 <div className="grid lg:grid-cols-2 gap-10 items-center">
@@ -26,12 +26,12 @@ const HeroSection = () => {
                                 Available for opportunities
                             </div>
 
-                            <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight animate-fade-in-up delay-100">
+                            <h1 className="text-4xl sm:text-5xl md:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight animate-fade-in-up delay-100">
                                 <span className="text-foreground">Imad Dumanjić</span>
                                 <br />
                                 <span className="gradient-text">Software Engineer</span>
                                 <br />
-                                <span className="text-muted-foreground text-3xl md:text-4xl lg:text-5xl">&amp; AI Enthusiast</span>
+                                <span className="text-muted-foreground text-2xl sm:text-3xl md:text-4xl lg:text-5xl">&amp; AI Enthusiast</span>
                             </h1>
                         </div>
 
@@ -40,20 +40,20 @@ const HeroSection = () => {
                             passionate about building innovative solutions at the intersection of software engineering and artificial intelligence.
                         </p>
 
-                        <div className="flex flex-wrap gap-4 justify-center lg:justify-start animate-fade-in-up delay-300">
-                            <Button variant="hero" size="xl" asChild>
+                        <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-300 px-4 sm:px-0">
+                            <Button variant="hero" size="xl" className="w-full sm:w-auto" asChild>
                                 <a href="#projects">
                                     Projects
                                     <ArrowRight />
                                 </a>
                             </Button>
-                            <Button variant="hero-outline" size="xl" asChild>
+                            <Button variant="hero-outline" size="xl" className="w-full sm:w-auto" asChild>
                                 <a href="#contact">
                                     <Mail className="mr-1" />
                                     Contact
                                 </a>
                             </Button>
-                            <Button variant="hero-outline" size="xl" asChild>
+                            <Button variant="hero-outline" size="xl" className="w-full sm:w-auto" asChild>
                                 <a href="#resume">
                                     <FileText className="mr-1" />
                                     Resume
@@ -69,7 +69,7 @@ const HeroSection = () => {
                             <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-full blur-3xl opacity-30 scale-110" />
 
                             {/* Image container */}
-                            <div className="relative w-72 h-72 md:w-80 md:h-80 lg:w-96 lg:h-96">
+                            <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96">
                                 <div className="absolute inset-0 rounded-full bg-gradient-to-r from-primary to-accent p-[3px]">
                                     <div className="w-full h-full rounded-full bg-card flex items-center justify-center overflow-hidden">
                                         {/* Placeholder with initials */}

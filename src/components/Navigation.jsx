@@ -22,7 +22,7 @@ const Navigation = () => {
 
     return (
         <nav
-            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
+            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled || isMobileMenuOpen
                 ? "bg-background/80 backdrop-blur-xl border-b border-border"
                 : "bg-transparent"
                 }`}
@@ -59,29 +59,33 @@ const Navigation = () => {
                     </div>
 
                     <button
-                        className="md:hidden p-2 text-foreground"
+                        className="md:hidden w-10 h-10 flex items-center justify-center rounded-xl glass-card text-foreground hover:bg-primary/10 transition-colors"
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         aria-label="Toggle menu"
                     >
-                        {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+                        {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
                     </button>
                 </div>
 
+                {/* Mobile Menu Overlay */}
                 {isMobileMenuOpen && (
-                    <div className="md:hidden py-4 border-t border-border">
-                        <div className="flex flex-col gap-4">
+                    <div className="md:hidden absolute top-full left-0 right-0 p-4 border-b border-white/10 bg-background/95 backdrop-blur-2xl shadow-2xl animate-fade-in-up origin-top">
+                        <div className="flex flex-col gap-2">
                             {navLinks.map((link) => (
                                 <a
                                     key={link.label}
                                     href={link.href}
-                                    className="text-foreground font-medium py-2 hover:text-primary transition-colors"
+                                    className="flex items-center justify-between p-4 rounded-xl hover:bg-white/5 text-foreground font-medium transition-all active:scale-[0.98]"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                 >
                                     {link.label}
+                                    <div className="w-1.5 h-1.5 rounded-full bg-primary/50" />
                                 </a>
                             ))}
 
-                            <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90 mt-2">
+                            <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent my-2" />
+
+                            <Button asChild className="w-full bg-primary text-primary-foreground hover:bg-primary/90 h-12 text-lg shadow-lg shadow-primary/20">
                                 <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
                                     Get in Touch
                                 </a>

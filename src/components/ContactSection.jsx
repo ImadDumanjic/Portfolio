@@ -73,7 +73,7 @@ const ContactSection = () => {
                 <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
                     {/* Contact info */}
                     <div className="space-y-8">
-                        <div className="glass-card p-8 space-y-6">
+                        <div className="glass-card p-6 md:p-8 space-y-6">
                             <h3 className="text-xl font-semibold text-foreground">Contact Information</h3>
 
                             <div className="space-y-4">
@@ -124,7 +124,7 @@ const ContactSection = () => {
                     </div>
 
                     {/* Contact form */}
-                    <div className="glass-card p-8">
+                    <div className="glass-card p-6 md:p-8">
                         <h3 className="text-xl font-semibold text-foreground mb-6">Send a Message</h3>
 
                         <form onSubmit={handleSubmit} className="space-y-6">
